@@ -1,0 +1,261 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+// <weight>: Use a value from 400 to 700
+// <uniquifier>: Use a unique and descriptive class name
+
+.afacad-<uniquifier> {
+  font-family: "Afacad", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+
+.archivo-<uniquifier> {
+  font-family: "Archivo", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+.birthstone-regular {
+  font-family: "Birthstone", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+
+
+
+.Totalbody{
+    width: 100%;
+    height: 800px;
+    background-color:#ffffff;
+}
+
+
+.header{
+    width: 100%;
+    height: 100px;
+
+}
+
+.menubar{
+    width: 1600px;
+    height: 100px;
+    margin: auto;
+    display: flex;
+}
+
+.menubar h1{
+     font-family: "Archivo", sans-serif;
+     padding-top: 30px;
+     font-size: 45px;
+     font-style: medium;
+}
+
+.menubar li{
+    list-style: none;
+       display: inline-block;
+         margin-left: 50px;
+
+ 
+}
+
+.menubar li a{
+    text-decoration: none;
+    color: black;
+    font-family: "Archivo", sans-serif;
+    font-size: 15px;
+     line-height: 90px;
+
+}
+
+
+
+.Banner h2{
+
+
+    color: #383838;
+    padding-top: 60px;
+    margin-left: 700px;
+
+}
+
+
+
+.Banner{
+    width: 100%;
+    height: 800px;
+    background-image: linear-gradient(to bottom right, #D7EEEF, #F5F9FC, #FEEFFF, #FFFDE6);
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: left;
+    
+}
+
+.Banner h2{
+
+    font-family: "Birthstone", cursive;
+    font-size: 120px;
+            font-weight: 400;
+            margin: 0;
+            text-align: center;
+
+}
+
+.Banner p{
+
+    font-family: "Afacad", sans-serif;
+    font-size: 22px;
+    color: #333333;
+    padding-top: 10px;
+    text-align: center;
+
+}
+
+
+.menubar button{
+     font-family: "Archivo", sans-serif;
+    font-size: 15px;
+    color: #FFFFFF;
+    background-color: #E640A6;
+    width: 150px;
+    height: 50px;
+    border-radius: 30px;
+    border: 0px;
+    margin-top: 10px;
+}
+
+.menubar img{
+     width: 200px;
+    height: 30px;
+    padding-top: 30px;
+}
+
+
+
+
+    
+
+
+
+
+
+  
+
+       
+
+        
+
+           .cursive-text {
+            font-family: 'Birthstone', cursive;
+            color: #E640A6;
+            font-size: 90px;
+            font-weight: normal;
+        }
+
+     
+
+
+
+      
+
+        
+
+
+
+       
+
+       
+       
+
+
+       
+
+
+        .footer {
+            background-color: #f2f2f2;
+            padding: 60px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex;
+           
+        }
+
+        .footer-logo img {
+            height: 30px;
+        }
+
+        .footer-info {
+            font-family: "Archivo", sans-serif;
+            display: flex;
+            gap: 50px;
+            font-size: 12px;
+            color: #555;
+            text-align: left;
+        }
+
+        .footer-col {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .footer-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .footer-item i {
+            margin-top: 3px;
+            color: #666;
+        }
+
+        .footer-item h4 {
+            font-family: "Archivo", sans-serif;
+            margin: 0 0 5px 0;
+            color: #333;
+            font-size: 13px;
+        }
+        
+        .footer-item p {
+            margin: 0;
+            line-height: 1.5;
+        }
+
+       
+
+
+
+
+    
+
+
+        .Back {
+            background-color: #E640A6;
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            font-size: 14px;
+            font-weight: 500;
+            text-align: center;
+            margin-left: 880px;
+        
+
+        }
+            
